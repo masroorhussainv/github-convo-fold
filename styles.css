@@ -1,0 +1,40 @@
+.gh-collapse-btn {
+  margin-left: 8px;
+  padding: 3px 8px;
+  font-size: 12px;
+  line-height: 1;
+  border-radius: 6px;
+  border: 1px solid rgba(27, 31, 35, 0.12);
+  background: rgba(240, 242, 245, 0.8);
+  cursor: pointer;
+  vertical-align: middle;
+  color: #24292f;
+}
+
+.gh-collapse-btn:hover {
+  background: rgba(228, 231, 235, 0.95);
+}
+
+.timeline-comment-group.gh-collapsed
+  .comment-body,
+.timeline-comment-group.gh-collapsed
+  .js-comment-body,
+.timeline-comment-group.gh-collapsed
+  .markdown-body,
+.timeline-comment-group.gh-collapsed
+  .edit-comment-hide,
+.timeline-comment-group.gh-collapsed
+  .Details-content--hidden,
+.timeline-comment-group.gh-collapsed
+  .js-minimize-comment,
+.timeline-comment-group.gh-collapsed
+  .previewable-comment-form {
+  display: none !important;
+}
+
+.gh-collapsed-indicator {
+  margin-left: 6px;
+  font-size: 12px;
+  color: #6a737d;
+}
+

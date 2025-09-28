@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub Thread Collapser",
+  "version": "1.0.0",
+  "description": "Adds Collapse/Expand buttons to GitHub PR/Issue conversation threads.",
+  "icons": {
+    "48": "icons/icon48.png"
+  },
+  "permissions": [],
+  "host_permissions": [
+    "https://github.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://github.com/*/*/pull/*",
+        "https://github.com/*/*/issues/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
+
